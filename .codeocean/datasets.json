@@ -1,0 +1,13 @@
+{
+	"version": 1,
+	"attached_datasets": [
+		{
+			"id": "17494011-7e38-48ee-931b-6afa364131f3",
+			"mount": "visual_coding_ophys"
+		},
+		{
+			"id": "caa3ab37-9fda-460d-8cce-0a43bff6cd7b",
+			"mount": "visual_coding_neuropixels"
+		}
+	]
+}
