@@ -23,7 +23,8 @@ RUN pip install -U --no-cache-dir \
     pynwb==4.1.0 \
     scipy==1.18.1 \
     seaborn==0.13.2 \
-    standard-transform==2.0.0
+    standard-transform==2.0.0 \
+    torch==2.3.0
 
 COPY postInstall /
 RUN --mount=type=secret,id=secrets . /run/secrets/secrets \
